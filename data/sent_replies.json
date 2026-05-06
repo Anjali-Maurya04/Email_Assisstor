@@ -1,0 +1,22 @@
+[
+  {
+    "to_email_id": "1",
+    "reply": "Dear Hiring Manager,\\nThank you for considering me for the Senior Python Developer position at TechCorp. After careful consideration, I regret to inform you that I am not interested in pursuing this opportunity further.\\nBest regards, [Your Name]",
+    "timestamp": "2026-05-06T16:25:02.981235"
+  },
+  {
+    "to_email_id": "1",
+    "reply": "Dear Hiring Manager, thank you for considering me for the Senior Python Developer position. After careful consideration, I regret to inform you that I will not be moving forward with the opportunity. I appreciate your time and wish the company all the best in finding a suitable candidate. Best regards, [Your Name]",
+    "timestamp": "2026-05-06T16:25:16.453799"
+  },
+  {
+    "to_email_id": "1",
+    "reply": "Dear [Sender], I regret to inform you that I am unable to accept your offer/request. Thank you for considering me. Best regards, [Your Name]",
+    "timestamp": "2026-05-06T16:32:48.370233"
+  },
+  {
+    "to_email_id": "6",
+    "reply": "What is the date and time of the flash sale?",
+    "timestamp": "2026-05-06T16:33:26.647376"
+  }
+]
